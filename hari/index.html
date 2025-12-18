@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Hoober — Auto Booking Demo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="app" class="app-root"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
+    state.currentUser = {
+        name: name,
+        email: email,
+        phone: phone,
+        isAutoOwner: isAutoOwner
+    };
+    state.currentView = 'home';
+    render();
+}
+
+// Initialize the app when the DOM is loaded
+document.addEventListener('DOMContentLoaded', init);
